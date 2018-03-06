@@ -1,5 +1,3 @@
-# Installation and Setup
-
 ## New to Ruby and Jekyll? Here is one way to set it up on Windows:
 1. Download Ruby Installer (use version 2.4.3-1 or the latest version recommended under "WHICH VERSION TO DOWNLOAD?") from https://rubyinstaller.org/downloads/ 
 2. Run setup  
